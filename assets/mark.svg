@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Robinko's Farm mark">
+  <rect x="2" y="2" width="60" height="60" rx="18" fill="#173d2d"/>
+  <path d="M18 43c5-15 17-24 29-24-1 13-10 25-25 27" fill="none" stroke="#d6e7bd" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M18 46c9-8 17-13 27-18M31 39l-1-11m-5 16-8-3" fill="none" stroke="#d6e7bd" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="43" cy="17" r="3" fill="#c3a36d"/>
+</svg>

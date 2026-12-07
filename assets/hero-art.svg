@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1040">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#244c37"/><stop offset="1" stop-color="#0e281e"/></linearGradient>
+    <linearGradient id="sun" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#e4d5b3"/><stop offset="1" stop-color="#bfa777"/></linearGradient>
+  </defs>
+  <rect width="900" height="1040" fill="url(#bg)"/>
+  <circle cx="683" cy="229" r="132" fill="url(#sun)" opacity=".95"/>
+  <path d="M0 606c134-93 257-116 389-71 130 44 223 52 511-71v576H0Z" fill="#426b4d" opacity=".8"/>
+  <path d="M0 727c173-83 308-69 458-24 167 50 285 31 442-43v380H0Z" fill="#193c2a"/>
+  <path d="M0 842c173-71 321-57 471-15 161 45 274 36 429-12v225H0Z" fill="#10281e"/>
+  <g fill="none" stroke="#d8dfc8" stroke-width="9" opacity=".85" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M223 687c-45-61-111-77-142-32-25 37 4 88 50 91 28 2 50-12 64-34 5 42 41 69 82 58 42-11 61-56 42-93-13-25-47-34-76-17"/>
+    <path d="M207 703c-11 26-10 61 10 84m-41-70-34 12m103-20 37-18"/>
+    <path d="M316 641c11-18 36-27 56-17 17 8 22 27 17 44 25-5 48 8 53 30 6 23-12 45-36 45h-76c-36 0-54-43-29-69 7-8 15-12 24-13-8-6-13-12-9-20Z"/>
+    <path d="M345 745v39m52-39v39m-63 0h24m27 0h24"/>
+  </g>
+  <g fill="#d8dfc8" opacity=".9"><circle cx="425" cy="658" r="5"/><circle cx="455" cy="681" r="4"/><circle cx="474" cy="641" r="3"/></g>
+  <path d="M87 140h726" stroke="#d8dfc8" stroke-opacity=".36"/>
+  <text x="88" y="111" fill="#e2e7d8" font-family="Arial,sans-serif" font-size="23" letter-spacing="8">ROBINKO'S FARM</text>
+  <text x="88" y="926" fill="#e5d6b2" font-family="Georgia,serif" font-size="31" font-style="italic">Eat Right from Nature's Best.</text>
+  <text x="88" y="975" fill="#e2e7d8" font-family="Arial,sans-serif" font-size="15" letter-spacing="5">FRESHNESS · QUALITY · TRUST</text>
+</svg>

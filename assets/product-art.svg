@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480">
+  <rect width="640" height="480" fill="#e9e6d8"/>
+  <circle cx="520" cy="80" r="180" fill="#d9dfc8" opacity=".7"/>
+  <circle cx="80" cy="420" r="220" fill="#d4c7a9" opacity=".35"/>
+  <path d="M0 337c145-55 243-25 352-5 99 18 196-7 288-46v194H0Z" fill="#d4d8c3"/>
+  <g fill="none" stroke="#345b43" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M191 275c-10-49 14-105 62-126 36-16 87-5 105 31 11 21 10 44 0 63 43-9 79 18 82 56 3 36-26 66-65 66H228c-34 0-62-25-62-58 0-15 8-26 25-32Z"/>
+    <path d="M251 157c-16-13-19-33-7-45 13-12 35-6 43 12m44 7c6-20 25-27 39-17 13 10 9 29-4 42"/>
+    <path d="m192 234-28-12 22 31m280 41 28 15-29 6"/>
+    <path d="M265 365v39m97-39v39m-57-4h-53m110 0h-53"/>
+  </g>
+  <text x="320" y="444" text-anchor="middle" fill="#274633" font-family="Arial,sans-serif" font-size="17" letter-spacing="4">ROBINKO'S FARM</text>
+</svg>
